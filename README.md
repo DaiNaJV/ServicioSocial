@@ -10,7 +10,7 @@ Flujo en la nube (GitHub Actions + Python) que lleva el servicio social de la so
 | 2. Horas y reportes | Valida los reportes bimestrales, los confirma solos a los 5 días si la dependencia no responde y manda a la oficina los atípicos y los posibles abandonos. |
 | 3. Cierre y liberación | Con 500 horas, 6 meses y evaluación satisfactoria, libera y genera la constancia en PDF con folio. |
 
-**Video (3 min):** *[liga pendiente]* · **Reporte diario de la oficina:** [issues con la etiqueta `reporte-oficina`](../../issues?q=label%3Areporte-oficina) · **Corridas:** [pestaña Actions](../../actions)
+**Reporte diario de la oficina:** [issues con la etiqueta `reporte-oficina`](../../issues?q=label%3Areporte-oficina) · **Corridas:** [pestaña Actions](../../actions)
 
 | Misión | Documento |
 |---|---|
