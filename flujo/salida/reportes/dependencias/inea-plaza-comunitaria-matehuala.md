@@ -1,8 +1,8 @@
-# Pendientes de INEA, plaza comunitaria Matehuala, 8 dic 2026
+# Pendientes de INEA, plaza comunitaria Matehuala, 9 dic 2026
 
 Responda por correo o en el archivo de respuestas; si no responde, el sistema aplica la regla indicada en cada aviso.
 
 | Aviso | Detalle |
 |---|---|
-| Nuevo estudiante por aceptar: Luis Ángel Pérez Soto | Luis Ángel Pérez Soto (Ingeniería Electromecánica, 79 % de créditos) fue asignado a Alfabetización y apoyo educativo. Si no responde, se acepta automáticamente el 9 dic 2026. |
-| Nuevo estudiante por aceptar: Daniela Fuentes Arriaga | Daniela Fuentes Arriaga (Ingeniería en Gestión Empresarial, 82 % de créditos) fue asignado a Alfabetización y apoyo educativo. Si no responde, se acepta automáticamente el 9 dic 2026. |
+| Luis Ángel Pérez Soto quedó aceptado | Como no hubo respuesta en 3 días, Luis Ángel Pérez Soto quedó aceptado automáticamente y empezó el 9 dic 2026. |
+| Daniela Fuentes Arriaga quedó aceptado | Como no hubo respuesta en 3 días, Daniela Fuentes Arriaga quedó aceptado automáticamente y empezó el 9 dic 2026. |
